@@ -1,0 +1,30 @@
+import pyttsx3
+import time
+
+
+print("hello world welcome to my home AI")
+#PARAMETRES DONNEES UTILISATEURS :
+nom = ["NATHANAEL","SOUKEINA"]
+name = input("ENTREZ VOTRE NOM : ")
+#prenom = input("ENTREZ PRENOM : ")
+identifiant = "TANGO ECHO NOVEMBER"
+identifiant = input("ENTREZ VOS IDENTIFIANT : ")
+print(identifiant)
+if name in nom :
+   print("AUTORISER A RENTREZ ")
+elif identifiant == "TANGO ECHO NAVEMBER": 
+   print("AUTORISER A RENTRE")
+   engine = pyttsx3.init()
+   engine.setProperty('rate',"39")
+   engine.say("identification terminé. bon rétour NAGALO, Déverouillage du systeme interne,  NAGALO vous êtes  autorisé à l'accès au garage pour l'instant,") 
+   engine.runAndWait() 
+
+
+else:
+   print("IDENTITY NO MATCH")   
+
+engine = pyttsx3.init()
+engine.setProperty('rate',"39")
+engine.say("identification terminé. bon rétour NAGALO. Déverouillage du systeme interne,  NAGALO vous êtes  autorisé à l'accès au garage pour l'instant,") 
+engine.runAndWait() 
+
